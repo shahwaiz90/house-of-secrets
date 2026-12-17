@@ -20,6 +20,12 @@
 <p>Your father went back to the family's old haveli to sell it, and came home with a mirror. Within a month he, your mother and your little brother were dead.</p>
 <p>You go to Purani Haveli to learn what killed them. Read the family's letters, search the hidden rooms, and watch the mirrors. Once you know the truth, she wakes. Find the silver, gold and bronze keys to the chained front door before she finds you.</p>
 <p class="dim">A first-person horror game for Android. It has jump scares and frightening scenes, and isn't meant for children.</p>
+<h2 id="trailer">Watch the trailer</h2>
+<a class="video" href="https://www.youtube.com/watch?v=N6nZ6sjqgAg" data-video="N6nZ6sjqgAg" aria-label="Play the trailer, 30 seconds">
+<img src="img/trailer.jpg?2" width="1280" height="720" alt="The Grey Woman clings to the ceiling in the light of a flashlight.">
+<span aria-hidden="true"></span>
+</a>
+<p class="dim">30 seconds, with sound. It has jump scares. Playing it loads the video from YouTube.</p>
 <h2 id="characters">The people of Purani Haveli</h2>
 <h3>Your family</h3>
 <article class="who">
@@ -52,7 +58,7 @@
 <h3>The house in 1931</h3>
 <p>Their letters are still in the house. Find them to learn who these people were.</p>
 <article class="who">
-<img src="img/characters/zahra.jpg" width="512" height="640" loading="lazy" alt="A dark shape. You have not met them yet.">
+<img src="img/characters/zahra.jpg" width="512" height="640" loading="lazy" alt="A pale woman in a dark red dress and an embroidered shawl.">
 <div>
 <h4>Zahra Begum</h4>
 <p class="dim">Noor's mother, lady of the house</p>
@@ -60,7 +66,7 @@
 </div>
 </article>
 <article class="who">
-<img src="img/characters/sikandar.jpg" width="512" height="640" loading="lazy" alt="A dark shape. You have not met them yet.">
+<img src="img/characters/sikandar.jpg" width="512" height="640" loading="lazy" alt="A stern man with a moustache, a black cap and a buttoned black coat.">
 <div>
 <h4>Sikandar Shah</h4>
 <p class="dim">Master of the house</p>
@@ -68,7 +74,7 @@
 </div>
 </article>
 <article class="who">
-<img src="img/characters/maryam.jpg" width="512" height="640" loading="lazy" alt="A dark shape. You have not met them yet.">
+<img src="img/characters/maryam.jpg" width="512" height="640" loading="lazy" alt="An older woman in a white headscarf and a brown shawl, with keys at her belt.">
 <div>
 <h4>Maryam Bibi</h4>
 <p class="dim">Housekeeper</p>
@@ -76,7 +82,7 @@
 </div>
 </article>
 <article class="who">
-<img src="img/characters/yusuf.jpg" width="512" height="640" loading="lazy" alt="A dark shape. You have not met them yet.">
+<img src="img/characters/yusuf.jpg" width="512" height="640" loading="lazy" alt="A skeleton in a torn shirt and waistcoat, sitting on a stone.">
 <div>
 <h4>Yusuf Khan</h4>
 <p class="dim">Gardener</p>
@@ -84,7 +90,7 @@
 </div>
 </article>
 <article class="who">
-<img src="img/characters/hamid.jpg" width="512" height="640" loading="lazy" alt="A dark shape. You have not met them yet.">
+<img src="img/characters/hamid.jpg" width="512" height="640" loading="lazy" alt="A man in glasses and a grey suit, with a stethoscope.">
 <div>
 <h4>Dr. Hamid Rahman</h4>
 <p class="dim">The family doctor</p>
@@ -122,5 +128,16 @@
 <p>Read the <a href="support.html">help page</a>, or write to <a href="mailto:ahmadshahwaiz@gmail.com">ahmadshahwaiz@gmail.com</a>.</p>
 </main>
 <footer>&copy; 2026 Ahmad Shahwaiz<br><a href="index.html">House of Secrets</a> &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="delete-data.html">Delete your data</a> &middot; <a href="support.html">Support</a> &middot; <a href="credits.html">Credits</a></footer>
+<script>
+document.querySelector(".video").addEventListener("click",function(e){
+  if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+  e.preventDefault();
+  var f=document.createElement("iframe");
+  f.src="https://www.youtube-nocookie.com/embed/"+this.dataset.video+"?autoplay=1&rel=0&playsinline=1";
+  f.title="House of Secrets trailer";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
+  f.referrerPolicy="strict-origin-when-cross-origin";f.className="video";
+  this.replaceWith(f);f.focus();
+});
+</script>
 </body>
 </html>
